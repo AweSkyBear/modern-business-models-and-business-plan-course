@@ -1,0 +1,50 @@
+:root {
+  --vp-c-brand-1: #6d28d9;
+  --vp-c-brand-2: #7c3aed;
+  --vp-c-brand-3: #8b5cf6;
+  --vp-c-brand-soft: rgba(124, 58, 237, 0.1);
+  --on-brand: #ffffff;
+  --vp-button-brand-bg: #6d28d9;
+  --vp-button-brand-hover-bg: #5b21b6;
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(120deg, #6d28d9 20%, #f97316);
+  --vp-home-hero-image-background-image: linear-gradient(-45deg, #8b5cf6 50%, #fb923c 50%);
+  --vp-home-hero-image-filter: blur(56px);
+  /* walkthrough "event" arrows: the default purple would look like the brand colour */
+  --vp-c-purple-1: #0e7490;
+  /* chart series: validated default palette from the dataviz skill */
+  --series-1: #257de0;
+  --series-2: #f47230;
+  --series-3: #00b894;
+  --chart-grid: #e7e7e7;
+  --chart-axis: #c2c2c2;
+}
+.dark {
+  --vp-c-brand-1: #c4b5fd;
+  --vp-c-brand-2: #a78bfa;
+  --vp-c-brand-3: #8b5cf6;
+  --vp-c-brand-soft: rgba(167, 139, 250, 0.16);
+  --on-brand: #1e1036;
+  --vp-c-purple-1: #22d3ee;
+  --series-1: #338ced;
+  --series-2: #e76624;
+  --series-3: #00a888;
+  --chart-grid: #303030;
+  --chart-axis: #474747;
+}
+
+/* "In practice" callout: ::: info 🎭 Three businesses */
+.custom-block.info {
+  border-color: #f97316;
+  background: rgba(249, 115, 22, 0.07);
+}
+
+.vp-doc table {
+  font-size: 14px;
+}
+
+/* The site title must fit above the sidebar. */
+.VPNavBarTitle .title {
+  font-size: 14px;
+  letter-spacing: -0.01em;
+}

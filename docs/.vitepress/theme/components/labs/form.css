@@ -1,0 +1,11 @@
+.form-box { margin: 24px 0; padding: 14px 18px 18px; border: 1px solid var(--vp-c-brand-1); border-radius: 14px; background: var(--vp-c-bg); }
+.form-box > header { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.form-box .badge { font-size: 11px; font-weight: 700; letter-spacing: 0.06em; background: var(--vp-c-brand-1); color: var(--on-brand); padding: 2px 8px; border-radius: 999px; }
+.form-box .count { margin-left: auto; font-size: 13px; color: var(--vp-c-text-2); }
+.form-box .bar { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; font-size: 13px; align-items: center; }
+.form-box button { border: 1px solid var(--vp-c-divider); border-radius: 8px; padding: 6px 12px; font-size: 13px; background: var(--vp-c-bg-soft); color: var(--vp-c-text-1); }
+.form-box button:hover { border-color: var(--vp-c-brand-1); }
+.form-box button.main { background: var(--vp-c-brand-1); border-color: var(--vp-c-brand-1); color: var(--on-brand); font-weight: 600; }
+.form-box textarea, .form-box input[type='text'], .form-box input[type='number'] { display: block; width: 100%; font-family: inherit; margin-top: 4px; padding: 8px 10px; font-weight: 400; font-size: 14px; line-height: 1.45; border: 1px solid var(--vp-c-divider); border-radius: 8px; background: var(--vp-c-bg-soft); color: var(--vp-c-text-1); }
+.form-box textarea::placeholder { color: var(--vp-c-text-3); }
+.form-box .fine { font-size: 13px; color: var(--vp-c-text-2); margin: 10px 0 0 !important; }
